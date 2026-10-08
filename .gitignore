@@ -1,0 +1,21 @@
+
+# canonical portfolio entries (hub/templates/gitignore)
+node_modules/
+.next/
+.wrangler/
+.vercel/
+.turbo/
+.cache/
+*.tsbuildinfo
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+!.env.*.example
+.DS_Store
+Thumbs.db
+desktop.ini
+*.sync-conflict-*
