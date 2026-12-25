@@ -36,7 +36,7 @@ Values live in `.env.local` / `.env` (gitignored) and the central store `.secret
 
 ## Deploy
 - Build/run: build the Docker image per the add-on `Dockerfile`
-- Deploy: copy the add-on dir to `\\192.168.8.60\addons\` then install/update from HA → Add-ons
+- Deploy: copy the add-on dir to `\\10.10.10.60\addons\` then install/update from HA → Add-ons
 - Env file: HA add-on `options` (config.yaml), no `.env`
 
 ## Notes
